@@ -1,0 +1,300 @@
+{
+ "shape": [
+  395,
+  34
+ ],
+ "missing": 0,
+ "dup": 0,
+ "lulus_n": 265,
+ "tidak_n": 130,
+ "g3": {
+  "count": 395.0,
+  "mean": 10.42,
+  "std": 4.58,
+  "min": 0.0,
+  "25%": 8.0,
+  "50%": 11.0,
+  "75%": 14.0,
+  "max": 20.0
+ },
+ "g3_zero": 38,
+ "corr_g3": {
+  "G2": 0.905,
+  "G1": 0.801,
+  "failures": -0.36,
+  "Medu": 0.217,
+  "age": -0.162,
+  "Fedu": 0.152,
+  "goout": -0.133,
+  "traveltime": -0.117
+ },
+ "imp_B": {
+  "failures": 0.1661,
+  "absences": 0.1144,
+  "goout": 0.0649,
+  "age": 0.0503,
+  "higher_yes": 0.038,
+  "Fedu": 0.035,
+  "health": 0.0319,
+  "freetime": 0.0294,
+  "famrel": 0.0294,
+  "schoolsup_yes": 0.0269
+ },
+ "baseline_acc": 0.6709,
+ "R": {
+  "A_dengan_G1G2": {
+   "Logistic Regression": {
+    "best": "{'m__C': 10}",
+    "cv_f1": 0.9432,
+    "train_acc": 0.981,
+    "acc": 0.8734,
+    "prec": 0.9574,
+    "rec": 0.8491,
+    "f1": 0.9,
+    "auc": 0.9521,
+    "cm": [
+     [
+      24,
+      2
+     ],
+     [
+      8,
+      45
+     ]
+    ]
+   },
+   "Decision Tree": {
+    "best": "{'m__max_depth': 3, 'm__min_samples_leaf': 10}",
+    "cv_f1": 0.9506,
+    "train_acc": 0.943,
+    "acc": 0.8861,
+    "prec": 0.94,
+    "rec": 0.8868,
+    "f1": 0.9126,
+    "auc": 0.9332,
+    "cm": [
+     [
+      23,
+      3
+     ],
+     [
+      6,
+      47
+     ]
+    ]
+   },
+   "Random Forest": {
+    "best": "{'m__max_depth': 10, 'm__min_samples_leaf': 1, 'm__n_estimators': 300}",
+    "cv_f1": 0.9526,
+    "train_acc": 1.0,
+    "acc": 0.8734,
+    "prec": 0.9574,
+    "rec": 0.8491,
+    "f1": 0.9,
+    "auc": 0.9398,
+    "cm": [
+     [
+      24,
+      2
+     ],
+     [
+      8,
+      45
+     ]
+    ]
+   },
+   "Gradient Boosting": {
+    "best": "{'m__learning_rate': 0.1, 'm__max_depth': 3, 'm__n_estimators': 100}",
+    "cv_f1": 0.9576,
+    "train_acc": 1.0,
+    "acc": 0.8987,
+    "prec": 0.9787,
+    "rec": 0.8679,
+    "f1": 0.92,
+    "auc": 0.9448,
+    "cm": [
+     [
+      25,
+      1
+     ],
+     [
+      7,
+      46
+     ]
+    ]
+   }
+  },
+  "B_tanpa_G1G2": {
+   "Logistic Regression": {
+    "best": "{'m__C': 0.01}",
+    "cv_f1": 0.8156,
+    "train_acc": 0.7215,
+    "acc": 0.6582,
+    "prec": 0.6757,
+    "rec": 0.9434,
+    "f1": 0.7874,
+    "auc": 0.6894,
+    "cm": [
+     [
+      2,
+      24
+     ],
+     [
+      3,
+      50
+     ]
+    ]
+   },
+   "Decision Tree": {
+    "best": "{'m__max_depth': 3, 'm__min_samples_leaf': 10}",
+    "cv_f1": 0.7966,
+    "train_acc": 0.769,
+    "acc": 0.6582,
+    "prec": 0.6857,
+    "rec": 0.9057,
+    "f1": 0.7805,
+    "auc": 0.5806,
+    "cm": [
+     [
+      4,
+      22
+     ],
+     [
+      5,
+      48
+     ]
+    ]
+   },
+   "Random Forest": {
+    "best": "{'m__max_depth': 5, 'm__min_samples_leaf': 3, 'm__n_estimators': 100}",
+    "cv_f1": 0.8166,
+    "train_acc": 0.7975,
+    "acc": 0.6582,
+    "prec": 0.6757,
+    "rec": 0.9434,
+    "f1": 0.7874,
+    "auc": 0.6372,
+    "cm": [
+     [
+      2,
+      24
+     ],
+     [
+      3,
+      50
+     ]
+    ]
+   },
+   "Gradient Boosting": {
+    "best": "{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__n_estimators': 100}",
+    "cv_f1": 0.8125,
+    "train_acc": 0.8196,
+    "acc": 0.6709,
+    "prec": 0.7077,
+    "rec": 0.8679,
+    "f1": 0.7797,
+    "auc": 0.5845,
+    "cm": [
+     [
+      7,
+      19
+     ],
+     [
+      7,
+      46
+     ]
+    ]
+   }
+  },
+  "C_tanpa_G2": {
+   "Logistic Regression": {
+    "best": "{'m__C': 0.1}",
+    "cv_f1": 0.878,
+    "train_acc": 0.8829,
+    "acc": 0.7975,
+    "prec": 0.8246,
+    "rec": 0.8868,
+    "f1": 0.8545,
+    "auc": 0.8911,
+    "cm": [
+     [
+      16,
+      10
+     ],
+     [
+      6,
+      47
+     ]
+    ]
+   },
+   "Decision Tree": {
+    "best": "{'m__max_depth': 7, 'm__min_samples_leaf': 5}",
+    "cv_f1": 0.8624,
+    "train_acc": 0.9177,
+    "acc": 0.8481,
+    "prec": 0.8596,
+    "rec": 0.9245,
+    "f1": 0.8909,
+    "auc": 0.91,
+    "cm": [
+     [
+      18,
+      8
+     ],
+     [
+      4,
+      49
+     ]
+    ]
+   },
+   "Random Forest": {
+    "best": "{'m__max_depth': 10, 'm__min_samples_leaf': 1, 'm__n_estimators': 100}",
+    "cv_f1": 0.887,
+    "train_acc": 1.0,
+    "acc": 0.7975,
+    "prec": 0.8246,
+    "rec": 0.8868,
+    "f1": 0.8545,
+    "auc": 0.8668,
+    "cm": [
+     [
+      16,
+      10
+     ],
+     [
+      6,
+      47
+     ]
+    ]
+   },
+   "Gradient Boosting": {
+    "best": "{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__n_estimators': 200}",
+    "cv_f1": 0.8814,
+    "train_acc": 0.9589,
+    "acc": 0.7595,
+    "prec": 0.8269,
+    "rec": 0.8113,
+    "f1": 0.819,
+    "auc": 0.8788,
+    "cm": [
+     [
+      17,
+      9
+     ],
+     [
+      10,
+      43
+     ]
+    ]
+   }
+  }
+ },
+ "env": {
+  "py": "3.13.12",
+  "sk": "1.9.1",
+  "pd": "3.0.6",
+  "np": "2.5.3",
+  "mpl": "3.11.1",
+  "os": "Windows-11-10.0.26300-SP0"
+ }
+}
